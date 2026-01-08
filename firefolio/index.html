@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arjun Dev · Future-forward Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero__backdrop"></div>
+        <nav class="top-nav">
+          <div class="top-nav__brand">
+            <span class="emblem">AD</span>
+            <div>
+              <a href="#home" class="brand-name">Arjun Dev</a>
+              <p class="brand-tagline">Principal Full-stack &amp; Product Engineer</p>
+            </div>
+          </div>
+          <div class="top-nav__links">
+            <a href="#projects">Projects</a>
+            <a href="#capabilities">Capabilities</a>
+            <a href="#journal">Journal</a>
+            <a href="#playbook">Playbook</a>
+            <a class="button button--ghost" href="#contact">Book Consultation</a>
+          </div>
+        </nav>
+
+        <section class="hero__content" id="home">
+          <div class="hero__headline">
+            <span class="pill pill--accent">Trusted by venture-backed product teams</span>
+            <h1>
+              Designing and shipping high-impact digital experiences
+              <span class="hero__highlight">with Firebase-powered intelligence.</span>
+            </h1>
+            <p>
+              मैं SaaS, fintech और creator प्लेटफ़ॉर्म्स के लिए realtime dashboards, automation tooling और multisurface अनुभव बनाता हूँ। Strategy से लेकर production तक—एक unified design-engineering पार्टनर।
+            </p>
+            <div class="hero__cta">
+              <a class="button button--primary" href="#projects">View live case studies</a>
+              <div class="hero__badge">
+                <span class="hero__score">98</span>
+                <span>Client NPS · पिछले 12 महीने</span>
+              </div>
+            </div>
+            <div class="hero__metrics">
+              <div>
+                <strong>08+</strong>
+                <span>साल का अनुभव</span>
+              </div>
+              <div>
+                <strong>32</strong>
+                <span>एंड-टू-एंड शिप्ड प्रोजेक्ट्स</span>
+              </div>
+              <div>
+                <strong>1.2M</strong>
+                <span>Monthly active users served</span>
+              </div>
+              <div>
+                <strong>⏱</strong>
+                <span>Avg. 6 सप्ताह में production launch</span>
+              </div>
+            </div>
+          </div>
+          <aside class="hero__showcase">
+            <div class="showcase-card">
+              <video src="assets/hero-reel.mp4" autoplay muted loop playsinline></video>
+              <div class="showcase-card__meta">
+                <h3>Live Ops Control Room</h3>
+                <p>Realtime analytics + alerting suite for a SaaS marketplace.</p>
+              </div>
+            </div>
+            <div class="showcase-tiles" id="dashboard-feed" aria-live="polite">
+              <article class="tile">
+                <span class="tile__label">Latest deployment</span>
+                <strong>v3.8 Copilot release</strong>
+                <small>Changelog synced via Firestore</small>
+              </article>
+              <article class="tile">
+                <span class="tile__label">Availability</span>
+                <strong>Feb '26 sprint: 1 slot left</strong>
+                <small>Schedule synced with Firebase</small>
+              </article>
+              <article class="tile">
+                <span class="tile__label">Currently pairing with</span>
+                <strong>ClarityHQ · Growth Dashboard</strong>
+                <small>Realtime collab workspace</small>
+              </article>
+            </div>
+          </aside>
+        </section>
+      </header>
+
+      <main>
+        <section class="notice" data-config-alert hidden>
+          <strong>Firebase कॉन्फ़िग नहीं मिला!</strong>
+          <span>firebase-config.js तैयार करें (firebase-config.example.js की कॉपी) और अपने प्रोजेक्ट की keys भरें।</span>
+        </section>
+
+        <section class="section" id="projects">
+          <header class="section__header">
+            <div>
+              <span class="section__eyebrow">गहरी केस स्टडीज़</span>
+              <h2 class="section__title">Selected Project Spotlights</h2>
+              <p class="section__subtitle">
+                Firestore में सेव projects यहाँ dynamic रूप से लोड होते हैं। हर कार्ड में टेक्निकल summary, impact metric और live लिंक दिखेगा।
+              </p>
+            </div>
+            <a class="section__link" href="#playbook">How engagements flow →</a>
+          </header>
+          <div class="projects-grid" id="project-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="section section--alt" id="capabilities">
+          <header class="section__header">
+            <div>
+              <span class="section__eyebrow">Engagement मॉडल</span>
+              <h2 class="section__title">Service Tracks</h2>
+              <p class="section__subtitle">Discovery → Delivery → Iteration, हर स्प्रिंट measurable outcomes के साथ।</p>
+            </div>
+          </header>
+          <div class="services-grid">
+            <article class="service-card">
+              <span class="service-card__tag">Rapid Validation</span>
+              <h3>Idea to interactive prototype in 10 days</h3>
+              <p>Product workshops, UX flows, high-fidelity Figma और working prototype—stakeholder buy-in के लिए तेज़ स्प्रिंट।</p>
+              <ul>
+                <li>Design systems audit</li>
+                <li>Interactive prototype</li>
+                <li>User testing report</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <span class="service-card__tag">Scale Engineering</span>
+              <h3>Realtime dashboards &amp; data pipelines</h3>
+              <p>Firebase/Firestore, Cloud Functions और serverless architecture से high-volume apps।</p>
+              <ul>
+                <li>Architecture blueprint</li>
+                <li>CI/CD & observability setup</li>
+                <li>Performance & accessibility scorecards</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <span class="service-card__tag">Shared Ownership</span>
+              <h3>Fractional product engineer for your squad</h3>
+              <p>2-3 दिन/सप्ताह embedded होकर roadmap, delivery और hiring support तक end-to-end।</p>
+              <ul>
+                <li>Backlog shaping</li>
+                <li>Mentorship & pairing</li>
+                <li>Post-launch experimentation</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="journal">
+          <header class="section__header">
+            <div>
+              <span class="section__eyebrow">Recent Thinking</span>
+              <h2 class="section__title">Product Journal</h2>
+              <p class="section__subtitle">साप्ताहिक नोट्स—shipping velocity, AI ethics और developer tooling पर।</p>
+            </div>
+            <a class="section__link" href="#contact">Newsletter join करें</a>
+          </header>
+          <div class="journal-grid" id="journal-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="section section--alt">
+          <header class="section__header">
+            <div>
+              <span class="section__eyebrow">Voices from founders</span>
+              <h2 class="section__title">Testimonials</h2>
+            </div>
+          </header>
+          <div class="testimonial-carousel" id="testimonial-list" aria-live="polite"></div>
+        </section>
+
+        <section class="section" id="playbook">
+          <header class="section__header">
+            <div>
+              <span class="section__eyebrow">Ship with confidence</span>
+              <h2 class="section__title">Delivery Playbook</h2>
+            </div>
+          </header>
+          <div class="timeline">
+            <div class="timeline__item">
+              <span class="timeline__step">01</span>
+              <div>
+                <h3>Discovery + Architecture</h3>
+                <p>Audit workshops, technical blueprint और KPIs freeze।</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <span class="timeline__step">02</span>
+              <div>
+                <h3>Design &amp; Build</h3>
+                <p>Design tokens, components library और Firebase-enabled backend तैयार।</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <span class="timeline__step">03</span>
+              <div>
+                <h3>Launch &amp; Iterate</h3>
+                <p>Observability, experiments और growth automation setup।</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contact">
+          <header class="section__header">
+            <div>
+              <span class="section__eyebrow">Ready to collaborate?</span>
+              <h2 class="section__title">Discovery Call Schedule करें</h2>
+              <p class="section__subtitle">नीचे फ़ॉर्म भरें। आपके संदेश Firestore → `inquiries` कलेक्शन में सेव होंगे और ईमेल notification (Firebase Functions) के लिए तैयार हैं।</p>
+            </div>
+          </header>
+          <div class="contact-layout">
+            <form class="form-card" id="contact-form">
+              <div class="form-feedback" aria-live="polite"></div>
+              <label>
+                पूरा नाम
+                <input type="text" name="name" required placeholder="आपका नाम" />
+              </label>
+              <label>
+                ईमेल
+                <input type="email" name="email" required placeholder="you@email.com" />
+              </label>
+              <label>
+                प्रोजेक्ट फोकस
+                <select name="interest" required>
+                  <option value="">चुनें...</option>
+                  <option value="ai">AI copilots / automation</option>
+                  <option value="dashboard">Realtime dashboards</option>
+                  <option value="platform">Platform redesign</option>
+                  <option value="consult">Product consulting</option>
+                </select>
+              </label>
+              <label>
+                Project details
+                <textarea name="message" rows="4" required placeholder="आपकी ज़रूरतें, timeline और budget संदर्भ लिखें"></textarea>
+              </label>
+              <button type="submit" class="button button--primary">संदेश भेजें</button>
+            </form>
+            <aside class="contact-cta">
+              <div class="contact-card">
+                <h3>Calendly लिंक चाहिए?</h3>
+                <p>प्राथमिकता से founders, product leads और design heads के साथ काम करता हूँ।</p>
+                <a class="button button--ghost" href="mailto:hi@arjundev.studio">hi@arjundev.studio</a>
+              </div>
+              <div class="contact-card contact-card--highlight">
+                <h3>Launch checklist</h3>
+                <ul>
+                  <li>Zero to production in 6 सप्ताह</li>
+                  <li>Design tokens + docs शामिल</li>
+                  <li>Firebase security rules ready</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__primary">
+          <div>
+            <strong>Arjun Dev Studio</strong>
+            <p>Digital products engineered with empathy + realtime data.</p>
+          </div>
+          <div class="footer__cta">
+            <p>March '26 mentorship cohort • waitlist open</p>
+            <a class="button button--ghost" href="#contact">Join waitlist</a>
+          </div>
+        </div>
+        <div class="footer__meta">
+          <div>
+            <span class="footer__label">HQ</span>
+            <p>Pune · Remote-first</p>
+          </div>
+          <div>
+            <span class="footer__label">Connect</span>
+            <p><a href="mailto:hi@arjundev.studio">hi@arjundev.studio</a></p>
+          </div>
+          <div>
+            <span class="footer__label">Social</span>
+            <p>
+              <a href="#">Twitter</a> · <a href="#">LinkedIn</a> · <a href="#">Dribbble</a>
+            </p>
+          </div>
+          <div class="footer__labelled">
+            <span class="footer__label">©</span>
+            <p><span id="year"></span> Arjun Dev Studio</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="firebase-config.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"></script>
+    <script type="module" src="scripts/firebaseClient.js"></script>
+    <script type="module" src="scripts/main.js"></script>
+  </body>
+</html>
